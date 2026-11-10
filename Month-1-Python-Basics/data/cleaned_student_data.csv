@@ -1,0 +1,21 @@
+student_id,name,department,study_hours,attendance,sleep_hours,marks,result
+1,Asha Patil,Computer,6.5,92.0,7.0,88.0,Pass
+2,Ravi Kumar,Mechanical,3.0,70.0,6.0,55.0,Fail
+3,Priya Nair,Computer,7.5,95.0,7.5,93.0,Pass
+4,Omkar Shinde,Civil,4.0,78.0,6.5,62.0,Pass
+5,Sneha Joshi,Electrical,5.5,88.0,7.0,76.0,Pass
+6,Karan Mehta,Mechanical,2.5,65.0,5.5,48.0,Fail
+8,Rohit Pawar,Civil,3.5,72.0,6.0,58.0,Fail
+9,Divya Rao,Electrical,6.0,91.0,7.5,81.0,Pass
+10,Aman Shaikh,Mechanical,4.5,80.0,6.5,66.0,Pass
+11,Pooja Kulkarni,Computer,8.0,97.0,8.0,95.0,Pass
+13,Meera Iyer,Electrical,7.0,94.0,7.0,89.0,Pass
+14,Sanket More,Mechanical,2.0,60.0,5.0,42.0,Fail
+15,Isha Bhosale,Computer,5.5,89.0,7.0,79.0,Pass
+16,Nikhil Gaikwad,Civil,3.0,68.0,6.0,52.0,Fail
+17,Tanvi Deshpande,Electrical,4.5,82.0,6.5,68.0,Pass
+19,Kiran Salve,Mechanical,3.5,74.0,6.0,59.0,Fail
+20,Anjali Menon,Civil,6.5,93.0,7.5,85.0,Pass
+21,Yash Thakur,Electrical,2.5,66.0,5.5,50.0,Fail
+22,Riya Chavan,Computer,7.0,96.0,7.5,90.0,Pass
+23,Sagar Wagh,Mechanical,5.0,84.0,7.0,72.0,Pass
